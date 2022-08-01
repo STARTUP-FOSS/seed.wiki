@@ -1,3 +1,10 @@
-Welcome to the seed wiki!
+## TOC
 
-TODO -- 
+Leadership
+===
+todo-
+
+MVP
+===
+todo--
+
